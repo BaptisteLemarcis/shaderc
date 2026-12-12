@@ -9,7 +9,7 @@ vars = {
   'effcee_revision': '1ceeb9a96e248dd1cc457c88a5f4de5e03519ff8',
   'glslang_revision': '235879694ac7301d493c65a14fffa07bc4eb8b02',
   'googletest_revision': 'fcf5529f043a9f445af921815a8013577a69ed75',
-  're2_revision': '4a8cee3dd3c3d81b6fe8b867811e193d5819df07',
+  're2_revision': 'f8d59480c652c6ced3de7de5a54f43769c6feb1a',
   'spirv_headers_revision': '04f10f650d514df88b76d25e83db360142c7b174',
   'spirv_tools_revision': 'fbe4f3ad913c44fe8700545f8ffe35d1382b7093',
 }
